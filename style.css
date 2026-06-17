@@ -1,0 +1,166 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 0;
+}
+
+.logo{
+    color: #7e0707;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav {
+    background: #111;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #8f0611;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+
+.produto {
+    background-color: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+button {
+    background-color: rgb(163, 8, 8);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.shapes1 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.shape-item {
+    background-color: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(90, 36, 36);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.shape-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.shape-item button {
+    margin-top: auto;
+    align-self: center;
+}
+
+.preco {
+    margin-top: auto;
+    align-self: center;
+    margin-bottom: 10px;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+                url("https://i.ytimg.com/vi/cdbfSfnRDX4/maxresdefault.jpg");
+    background-size: contain;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #7e0707;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #a50d0d;
+}
+
+.sobre {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.sobre p {
+    line-height: 1.8;
+}
+
+.destaques {
+    padding: 50px 20px;
+    background: #ececec;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+}
