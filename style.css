@@ -1173,6 +1173,79 @@ a {
     }
 }
 
+@media (max-width: 575.98px) {
+    .announcement-bar {
+        padding-inline: 0.7rem;
+        font-size: 0.58rem;
+        letter-spacing: 0.09em;
+        line-height: 1.5;
+    }
+
+    .brand-name {
+        font-size: 1.25rem;
+    }
+
+    .hero-section {
+        padding-block: 3rem;
+    }
+
+    .hero-title {
+        font-size: clamp(2.55rem, 12vw, 3.5rem);
+        overflow-wrap: anywhere;
+    }
+
+    .hero-section .d-flex > .btn {
+        width: 100%;
+    }
+
+    .hero-art {
+        min-height: 17rem;
+    }
+
+    .hero-board {
+        width: min(62%, 15rem);
+        max-height: 19rem;
+    }
+
+    .art-stamp {
+        top: 1rem;
+        left: 1rem;
+        width: 3.5rem;
+        height: 3.5rem;
+        font-size: 0.52rem;
+    }
+
+    .art-caption {
+        right: 0.75rem;
+        bottom: 0.75rem;
+        font-size: 0.52rem;
+    }
+
+    .cart-line {
+        grid-template-columns: 3.5rem minmax(0, 1fr);
+        gap: 0.65rem;
+    }
+
+    .cart-line img,
+    .cart-thumb {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .cart-line-actions {
+        grid-column: 2;
+        justify-self: end;
+    }
+
+    .cart-line h3 {
+        overflow-wrap: anywhere;
+    }
+
+    .modal-footer .btn {
+        white-space: normal;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -1184,3 +1257,4 @@ a {
         transition-duration: 0.01ms !important;
     }
 }
+
