@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Ofertas especiais de Black Friday SKATERROR para skate, roupas e peças.">
+    <title>Black Friday | SKATERROR</title>
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="promocoes">
+    <header>
+        <div class="announcement-bar text-center"><a href="promocoes.html">BLACK FRIDAY SKATERROR <span aria-hidden="true">•</span> OFERTAS DA SESSÃO <span aria-hidden="true">↗</span></a></div>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand brand-lockup" href="index.html" aria-label="SKATERROR, página inicial"><span class="brand-name">SKATE<span>RROR</span></span><span class="brand-caption">SKATE SHOP · CAMPINAS</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item dropdown" data-category-dropdown></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="promocoes.html">Black Friday</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                        <li class="nav-item"><a class="nav-link" data-account-link href="login.html">Entrar</a></li>
+                        <li class="nav-item"><button class="btn btn-outline-light cart-button" type="button" data-bs-toggle="modal" data-bs-target="#cartModal" aria-label="Abrir carrinho">Carrinho <span class="cart-count" data-cart-count>0</span></button></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="black-friday-hero">
+            <div class="container">
+                <p class="eyebrow eyebrow-light">BLACK FRIDAY SKATERROR</p>
+                <div class="row align-items-end g-4">
+                    <div class="col-lg-8"><h1>BLACK<br><span>FRIDAY</span></h1></div>
+                    <div class="col-lg-4"><p>Ofertas especiais em shapes, trucks, rodas, acessórios e roupas. Escolha uma categoria e explore.</p><a class="btn btn-light btn-lg" href="produtos.html">Ver catálogo completo <span aria-hidden="true">↗</span></a></div>
+                </div>
+                <div class="black-friday-stamp">SKATERROR<br>SALE</div>
+            </div>
+        </section>
+        <section class="catalog-section" aria-labelledby="offers-title">
+            <div class="container">
+                <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+                    <div><p class="eyebrow">OFERTAS DA SESSÃO</p><h2 id="offers-title">Black Friday SKATERROR</h2></div>
+                    <p class="campaign-note">Confira os produtos em oferta e escolha seus favoritos.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12 col-lg-4 col-xl-3">
+                        <aside class="filter-panel" aria-label="Filtros das ofertas">
+                            <h2 class="h5">Filtrar ofertas</h2>
+                            <div class="mb-3"><label class="form-label" for="product-search">Buscar</label><input class="form-control" type="search" id="product-search" placeholder="Nome ou categoria" autocomplete="off"></div>
+                            <div class="mb-3">
+                                <label class="form-label" for="category-filter">Categorias</label>
+                                <select class="form-select" id="category-filter">
+                                    <option value="todos">Todas as categorias</option>
+                                    <option value="skate-montado">Skate montado</option><option value="kit-protecao">Kit de proteção</option>
+                                    <option value="shape-maple">Shape Maple</option><option value="shape-nacional">Shape Nacional</option>
+                                    <option value="shape-powerlyte">Shape Powerlyte</option><option value="truck-nacional">Truck Nacional</option>
+                                    <option value="truck-importado">Truck Importado</option><option value="parafusos">Parafusos</option>
+                                    <option value="rodas">Rodas</option><option value="rolamento">Rolamento</option>
+                                    <option value="lixa">Lixa</option><option value="amortecedores">Amortecedores</option>
+                                    <option value="chaves-skate">Chaves para skate</option><option value="old-school">Old School</option>
+                                    <option value="surfskate">Skate simulador de surf</option><option value="longboard">Longboard</option>
+                                    <option value="cruiser">Skate Cruiser</option><option value="fingerboard">Fingerboard</option>
+                                    <option value="roupas">Roupas</option>
+                                </select>
+                            </div>
+                            <div class="mb-3"><label class="form-label" for="sort-filter">Ordenar por</label><select class="form-select" id="sort-filter"><option value="destaques">Destaques</option><option value="menor-preco">Menor preço</option><option value="maior-preco">Maior preço</option><option value="maior-desconto">Maior desconto</option></select></div>
+                            <p class="filter-note mb-0">Os filtros atualizam os resultados na hora.</p>
+                        </aside>
+                    </div>
+                    <div class="col-12 col-lg-8 col-xl-9">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"><p class="results-count mb-0" id="product-count" aria-live="polite">Carregando ofertas...</p><span class="catalog-note">OFERTAS BLACK FRIDAY</span></div>
+                        <div class="row g-4" id="product-list" aria-live="polite"></div>
+                        <p class="empty-results" id="empty-results" hidden>Nenhuma oferta encontrada nessa categoria.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><div class="row g-4">
+        <div class="col-md-6"><a class="footer-brand" href="index.html">SKATERROR</a><p>Skate, peças, roupas e cultura de rua em Campinas, SP.</p></div>
+        <div class="col-6 col-md-3"><h2 class="footer-heading">NAVEGUE</h2><ul class="footer-links"><li><a href="produtos.html">Produtos</a></li><li><a href="promocoes.html">Black Friday</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+        <div class="col-6 col-md-3"><h2 class="footer-heading">SKATERROR</h2><p>Confira os preços e ofertas da loja.</p><p></p></div>
+    </div><div class="footer-bottom"><span>© <span data-current-year>2026</span> SKATERROR</span><span>SKATE • RUA • ATITUDE</span></div></div></footer>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content cart-modal">
+        <div class="modal-header"><div><p class="eyebrow mb-1">SKATERROR</p><h2 class="modal-title fs-5" id="cartModalLabel">Seu carrinho</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+        <div class="modal-body" id="cart-items" aria-live="polite"><p class="empty-cart mb-0">Seu carrinho está vazio. Explore as categorias para começar.</p></div>
+        <div class="modal-footer d-block"><div class="d-flex justify-content-between align-items-center mb-3"><span>Total </span><strong id="cart-total">R$ 0,00</strong></div><p class="cart-disclaimer">Seu carrinho fica salvo neste navegador.</p><a class="btn btn-danger w-100" href="pagamento.html">Ir para pagamento</a></div>
+    </div></div></div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="cartToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body d-flex justify-content-between align-items-center gap-3"><span id="cartToastMessage">Produto adicionado ao carrinho.</span><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Fechar"></button></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

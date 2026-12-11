@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Acesse a conta  SKATERROR e associe seu carrinho neste navegador.">
+    <title>Minha conta | SKATERROR</title>
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="conta">
+    <header>
+        <div class="announcement-bar text-center"><a href="promocoes.html">BLACK FRIDAY SKATERROR <span aria-hidden="true">•</span> OFERTAS DA SESSÃO <span aria-hidden="true">↗</span></a></div>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand brand-lockup" href="index.html" aria-label="SKATERROR, página inicial"><span class="brand-name">SKATE<span>RROR</span></span><span class="brand-caption">SKATE SHOP · CAMPINAS</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item dropdown" data-category-dropdown></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="promocoes.html">Black Friday</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" data-account-link href="login.html">Entrar</a></li>
+                        <li class="nav-item"><button class="btn btn-outline-light cart-button" type="button" data-bs-toggle="modal" data-bs-target="#cartModal" aria-label="Abrir carrinho">Carrinho <span class="cart-count" data-cart-count>0</span></button></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-intro"><div class="container">
+            <p class="eyebrow">MINHA CONTA</p><h1>Entre no<br><span>seu rolê.</span></h1>
+            <p>Entre na sua conta e mantenha seu carrinho organizado.</p>
+        </div></section>
+        <section class="account-section"><div class="container"><div class="row g-4 justify-content-center">
+            <div class="col-lg-5"><aside class="account-note">
+                <p class="eyebrow eyebrow-light">SEU CARRINHO</p><h2>Salvo neste navegador.</h2>
+                <p>Entre ou crie seu perfil para acompanhar seus produtos neste navegador.</p>
+                <p class="account-status" id="account-status" aria-live="polite">Você está navegando como visitante.</p>
+            </aside></div>
+            <div class="col-lg-6"><div class="account-form-wrap">
+                <h2>Entrar ou criar perfil</h2>
+                <p class="form-intro">Informe seu nome, e-mail e uma senha para continuar.</p>
+                <form id="login-form" novalidate>
+                    <div class="mb-3"><label class="form-label" for="login-name">Nome</label><input class="form-control" id="login-name" name="nome" type="text" autocomplete="name" required minlength="2"><div class="invalid-feedback">Informe seu nome.</div></div>
+                    <div class="mb-3"><label class="form-label" for="login-email">E-mail</label><input class="form-control" id="login-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required><div class="invalid-feedback">Digite um e-mail válido.</div></div>
+                    <div class="mb-3"><label class="form-label" for="login-password">Senha</label><input class="form-control" id="login-password" name="senha" type="password" autocomplete="new-password" minlength="6" required><div class="invalid-feedback">Digite pelo menos 6 caracteres.</div></div>
+                    <button class="btn btn-danger btn-lg" type="submit">Entrar ou criar conta <span aria-hidden="true">↗</span></button>
+                    <button class="btn btn-outline-dark ms-sm-2 mt-2 mt-sm-0" id="logout-button" type="button" data-logout hidden>Sair</button>
+                    <div class="alert alert-success mt-3" id="login-feedback" role="status" hidden></div>
+                </form>
+                <p class="form-disclaimer">Seu nome, e-mail e carrinho ficam salvos neste navegador. A senha não é armazenada.</p>
+            </div></div>
+        </div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container"><div class="row g-4">
+        <div class="col-md-6"><a class="footer-brand" href="index.html">SKATERROR</a><p>Skate, peças, roupas e cultura de rua em Campinas, SP.</p></div>
+        <div class="col-6 col-md-3"><h2 class="footer-heading">NAVEGUE</h2><ul class="footer-links"><li><a href="produtos.html">Produtos</a></li><li><a href="promocoes.html">Black Friday</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+        <div class="col-6 col-md-3"><h2 class="footer-heading">SKATERROR</h2><p>Entre e mantenha seu carrinho neste navegador.</p><p>O perfil fica salvo neste navegador.</p></div>
+    </div><div class="footer-bottom"><span>© <span data-current-year>2026</span> SKATERROR</span><span>SKATE • RUA • ATITUDE</span></div></div></footer>
+
+    <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content cart-modal">
+        <div class="modal-header"><div><p class="eyebrow mb-1">SKATERROR</p><h2 class="modal-title fs-5" id="cartModalLabel">Seu carrinho</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button></div>
+        <div class="modal-body" id="cart-items" aria-live="polite"><p class="empty-cart mb-0">Seu carrinho está vazio. Explore as categorias para começar.</p></div>
+        <div class="modal-footer d-block"><div class="d-flex justify-content-between align-items-center mb-3"><span>Total </span><strong id="cart-total">R$ 0,00</strong></div><p class="cart-disclaimer">Seu carrinho fica salvo neste navegador.</p><a class="btn btn-danger w-100" href="pagamento.html">Ir para pagamento</a></div>
+    </div></div></div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="cartToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body d-flex justify-content-between align-items-center gap-3"><span id="cartToastMessage">Produto adicionado ao carrinho.</span><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Fechar"></button></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
